@@ -1,0 +1,50 @@
+# Publishes https://evo-dev-solutions.github.io/: the studio website at / and every live product at /<slug>/.
+# It always builds from the main branches, so the live site is exactly what was merged and tested.
+# Runs on demand (gh workflow run deploy.yml), on every push here, and every two hours as a safety net.
+name: Deploy
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+  repository_dispatch:
+    types: [deploy]
+  schedule:
+    - cron: '17 */2 * * *'
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: evo-dev-solutions/evo-dev-solutions
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      # scripts/assemble.mjs builds the studio site, then clones and builds each live product from its main branch.
+      - run: npm run build
+        env:
+          SITE_ORIGIN: https://evo-dev-solutions.github.io
+      - run: node scripts/check.mjs site
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
