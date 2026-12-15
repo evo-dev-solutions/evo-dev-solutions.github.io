@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420"><style>
+    .ln,.ln2,.sig{fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .ln{stroke:#9aa2ac;stroke-width:1.6} .ln2{stroke:#f5f7f9;stroke-width:2.6} .sig{stroke:#8fb0d6;stroke-width:3.2}
+    .bg{fill:#1a2028} .soft,.soft-bg{fill:#2a323c} .mute{fill:#6b7480} .ink{fill:#f5f7f9} .fsig{fill:#8fb0d6} .fsig-soft{fill:#2b4e72}
+    .grid,.dash{display:none} .anim{display:none}
+    text{font:600 11px monospace;fill:#c9ced4} .tx-big{font-size:15px;fill:#fff} .tx-sig{fill:#8fb0d6} .tx-on{fill:#17283a}</style>
+  <g class="fl3"><rect x="40" y="40" width="380" height="320" rx="12" class="bg ln"/>
+    <path d="M78 40L78 360" class="ln grid"/><path d="M116 40L116 360" class="ln grid"/><path d="M154 40L154 360" class="ln grid"/><path d="M192 40L192 360" class="ln grid"/><path d="M230 40L230 360" class="ln grid"/><path d="M268 40L268 360" class="ln grid"/><path d="M306 40L306 360" class="ln grid"/><path d="M344 40L344 360" class="ln grid"/><path d="M382 40L382 360" class="ln grid"/>
+    <path d="M40 80L420 80" class="ln grid"/><path d="M40 120L420 120" class="ln grid"/><path d="M40 160L420 160" class="ln grid"/><path d="M40 200L420 200" class="ln grid"/><path d="M40 240L420 240" class="ln grid"/><path d="M40 280L420 280" class="ln grid"/><path d="M40 320L420 320" class="ln grid"/></g>
+  <g class="fl1">
+    <path d="M90 300 C 130 140, 250 120, 300 200 S 380 290, 400 120" class="sig draw" pathLength="1"/>
+    <path d="M90 300L130 140" class="ln2"/><path d="M300 200L250 120" class="ln2"/><path d="M300 200L350 280" class="ln2"/><path d="M400 120L380 290" class="ln2"/>
+    <rect x="84" y="294" width="12" height="12" rx="2" class="bg sig"/><rect x="294" y="194" width="12" height="12" rx="2" class="bg sig"/><rect x="394" y="114" width="12" height="12" rx="2" class="bg sig"/>
+    <circle cx="130" cy="140" r="5" class="fsig"/><circle cx="250" cy="120" r="5" class="fsig"/><circle cx="350" cy="280" r="5" class="fsig"/><circle cx="380" cy="290" r="5" class="fsig"/>
+  </g>
+  <g class="fl2"><rect x="450" y="40" width="160" height="150" rx="12" class="bg ln2"/><text x="466" y="62" class="tx" text-anchor="start">COMPONENTS</text>
+    <rect x="466" y="76" width="60" height="22" rx="11" class="fsig"/><rect x="534" y="76" width="60" height="22" rx="11" class="soft ln"/>
+    <rect x="466" y="108" width="128" height="26" rx="6" class="soft ln"/><rect x="476" y="119" width="70" height="5" rx="2.5" class="mute"/>
+    <circle cx="474" cy="160" r="7" class="fsig"/><circle cx="494" cy="160" r="7" class="ink"/><circle cx="514" cy="160" r="7" class="mute"/><circle cx="534" cy="160" r="7" class="soft ln2"/><rect x="552" y="152" width="42" height="16" rx="8" class="soft ln"/></g>
+  <g class="fl1"><rect x="450" y="210" width="160" height="160" rx="12" class="bg ln2"/><text x="466" y="232" class="tx" text-anchor="start">3D · REAL TIME</text><path d="M513.5 293.4L509 271.5M513.5 293.4L511.3 325.3M513.5 293.4L546.5 293.4M509 271.5L505.3 309.8M509 271.5L551 271.5M511.3 325.3L505.3 309.8M511.3 325.3L548.7 325.3M505.3 309.8L554.7 309.8M546.5 293.4L551 271.5M546.5 293.4L548.7 325.3M551 271.5L554.7 309.8M548.7 325.3L554.7 309.8" class="sig"></path></g>
+  </svg>

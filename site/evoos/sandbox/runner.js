@@ -1,0 +1,4 @@
+"use strict";(()=>{var g=Object.getPrototypeOf(async function(){}).constructor,i=["fetch","XMLHttpRequest","WebSocket","EventSource","importScripts","indexedDB","caches","localStorage","sessionStorage","postMessage"],l=n=>{if(typeof n=="string")return n;try{return typeof n=="object"&&n!==null?JSON.stringify(n,null,2):String(n)}catch{return String(n)}};async function u(n,c=2e4){let t=[],r=0,o=(...e)=>{let s=e.map(l).join(" ");r+=s.length+1,r<=c?t.push(s):r-s.length-1<=c&&t.push("\u2026 output truncated")},a={log:o,info:o,warn:o,error:o,debug:o};try{let s=await new g("console",...i,n)(a,...i.map(()=>{}));return s!==void 0&&o("=>",s),{out:t.join(`
+`),error:null}}catch(e){return{out:t.join(`
+`),error:e instanceof Error?`${e.name}: ${e.message}`:String(e)}}}self.onmessage=async n=>{let{id:c,code:t}=n.data,r=await u(t);self.postMessage({id:c,...r})};})();
+//# sourceMappingURL=runner.js.map

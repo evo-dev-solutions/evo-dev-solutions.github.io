@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420"><style>
+    .ln,.ln2,.sig{fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .ln{stroke:#9aa2ac;stroke-width:1.6} .ln2{stroke:#f5f7f9;stroke-width:2.6} .sig{stroke:#8fb0d6;stroke-width:3.2}
+    .bg{fill:#1a2028} .soft,.soft-bg{fill:#2a323c} .mute{fill:#6b7480} .ink{fill:#f5f7f9} .fsig{fill:#8fb0d6} .fsig-soft{fill:#2b4e72}
+    .grid,.dash{display:none} .anim{display:none}
+    text{font:600 11px monospace;fill:#c9ced4} .tx-big{font-size:15px;fill:#fff} .tx-sig{fill:#8fb0d6} .tx-on{fill:#17283a}</style>
+  <g class="fl2" transform="rotate(-7 220 220)">
+    <g>
+  <rect x="140" y="56" width="160" height="320" rx="26" class="bg ln2"/><rect x="148" y="64" width="144" height="304" rx="20" class="soft-bg"/>
+  <rect x="198" y="71" width="44" height="11" rx="6" class="ink"/>
+  
+      <text x="160" y="104" class="tx" text-anchor="start">9:41</text><text x="282" y="104" class="tx-sig" text-anchor="end">OFFLINE</text>
+      <rect x="158" y="118" width="124" height="64" rx="12" class="soft"/><text x="170" y="140" class="tx" text-anchor="start">LESSON 12</text><rect x="170" y="152" width="86" height="5" rx="2.5" class="mute"/><rect x="170" y="163" width="60" height="5" rx="2.5" class="mute"/>
+      <rect x="158" y="194" width="124" height="38" rx="10" class="soft"/><circle cx="176" cy="213" r="8" class="fsig"/><rect x="192" y="206" width="70" height="5" rx="2.5" class="mute"/><rect x="192" y="216" width="44" height="5" rx="2.5" class="mute"/><rect x="158" y="240" width="124" height="38" rx="10" class="soft"/><circle cx="176" cy="259" r="8" class="mute"/><rect x="192" y="252" width="70" height="5" rx="2.5" class="mute"/><rect x="192" y="262" width="44" height="5" rx="2.5" class="mute"/><rect x="158" y="286" width="124" height="38" rx="10" class="soft"/><circle cx="176" cy="305" r="8" class="mute"/><rect x="192" y="298" width="70" height="5" rx="2.5" class="mute"/><rect x="192" y="308" width="44" height="5" rx="2.5" class="mute"/>
+      <rect x="158" y="334" width="124" height="22" rx="11" class="fsig"/><text x="220" y="349" class="tx-on" text-anchor="middle">START</text></g>
+  </g>
+  <g class="fl1" transform="rotate(6 430 220)">
+    <g>
+  <rect x="350" y="70" width="160" height="320" rx="26" class="bg ln2"/><rect x="358" y="78" width="144" height="304" rx="20" class="soft-bg"/>
+  <circle cx="430" cy="90" r="5" class="ink"/>
+  
+      <circle cx="430" cy="170" r="46" class="ln"/><circle cx="430" cy="170" r="46" class="sig ring draw" pathLength="1" transform="rotate(-90 430 170)"/><text x="430" y="166" class="tx-big" text-anchor="middle">934</text><text x="430" y="184" class="tx" text-anchor="middle">OFFLINE</text>
+      <path d="M372 262 L376 262 L381.4 271.6355818541719 L386.8 269.2170192055005 L392.2 249.62020913468848 L397.6 242.56399757415664 L403 263.29071992852687 L408.4 271.98543345374605 L413.8 266.46737707289094 L419.2 247.09912355645824 L424.6 245.2363611537813 L430 264.5210022209599 L435.4 271.8677196427461 L440.8 263.50855113219217 L446.2 245.27576777078136 L451.6 248.69367790706175 L457 265.6332392183176 L462.4 271.2879523407724 L467.8 260.4790876640629 L473.2 244.23551995382832 L478.6 252.77405984638892 L484 266.57535070287764 L489.4 270.2732790059538" class="sig wave draw" pathLength="1"/>
+      <rect x="368" y="296" width="124" height="40" rx="10" class="soft"/><path d="M380 324 c 8 -14, 14 6, 22 -6 s 12 8, 20 -4 s 10 6, 18 -2" class="ln2 draw" pathLength="1"/>
+      <rect x="368" y="346" width="58" height="22" rx="11" class="soft"/><rect x="434" y="346" width="58" height="22" rx="11" class="fsig"/></g>
+  </g>
+  <g class="fl3"><rect x="486" y="58" width="120" height="40" rx="12" class="bg ln2"/><circle cx="506" cy="78" r="8" class="fsig"/><rect x="522" y="70" width="62" height="5" rx="2.5" class="mute"/><rect x="522" y="80" width="42" height="5" rx="2.5" class="mute"/></g>
+  <g class="fl2"><rect x="40" y="300" width="108" height="40" rx="12" class="bg ln2"/><text x="56" y="324" class="tx-sig" text-anchor="start">5K+ INSTALLS</text></g>
+  </svg>

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://evo-dev-solutions.github.io/git-universe/sitemap.xml
