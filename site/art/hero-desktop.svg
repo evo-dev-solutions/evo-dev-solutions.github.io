@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420"><style>
+    .ln,.ln2,.sig{fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .ln{stroke:#9aa2ac;stroke-width:1.6} .ln2{stroke:#f5f7f9;stroke-width:2.6} .sig{stroke:#8fb0d6;stroke-width:3.2}
+    .bg{fill:#1a2028} .soft,.soft-bg{fill:#2a323c} .mute{fill:#6b7480} .ink{fill:#f5f7f9} .fsig{fill:#8fb0d6} .fsig-soft{fill:#2b4e72}
+    .grid,.dash{display:none} .anim{display:none}
+    text{font:600 11px monospace;fill:#c9ced4} .tx-big{font-size:15px;fill:#fff} .tx-sig{fill:#8fb0d6} .tx-on{fill:#17283a}</style>
+  <g class="fl1">
+    <rect x="110" y="50" width="420" height="270" rx="12" class="bg ln2"/><rect x="122" y="62" width="396" height="246" rx="6" class="soft-bg"/>
+    <path d="M280 320 L270 362 L370 362 L360 320" class="ln2 bg"/><path d="M240 364L400 364" class="ln2"/>
+    <g><rect x="132" y="72" width="376" height="226" rx="10" class="bg ln2"/><path d="M132 98L508 98" class="ln"/><circle cx="148" cy="85" r="4" class="mute"/><circle cx="162" cy="85" r="4" class="mute"/><circle cx="176" cy="85" r="4" class="mute"/><text x="320" y="89" class="tx" text-anchor="middle">session · prod-02</text></g>
+    <rect x="132" y="98" width="92" height="200" rx="0" class="soft"/><rect x="144" y="112" width="56" height="5" rx="2.5" class="mute"/><rect x="144" y="130" width="44" height="5" rx="2.5" class="mute"/><rect x="144" y="148" width="62" height="5" rx="2.5" class="mute"/><rect x="144" y="166" width="38" height="5" rx="2.5" class="mute"/><rect x="144" y="184" width="50" height="5" rx="2.5" class="mute"/><rect x="144" y="202" width="46" height="5" rx="2.5" class="mute"/><rect x="144" y="220" width="58" height="5" rx="2.5" class="mute"/><rect x="140" y="106" width="76" height="17" rx="4" class="fsig-soft"/>
+    <path d="M224 98L224 298" class="ln"/>
+    <rect x="232" y="104" width="70" height="18" rx="4" class="fsig"/><text x="267" y="117" class="tx-on" text-anchor="middle">TERMINAL</text><rect x="306" y="104" width="54" height="18" rx="4" class="soft"/><text x="333" y="117" class="tx" text-anchor="middle">SFTP</text>
+    <g class="type t0"><text x="240" y="146" class="tx-code" text-anchor="start">$ ssh deploy@prod-02</text></g><g class="type t1"><text x="240" y="168" class="tx-sig" text-anchor="start">Connected · 18 ms</text></g><g class="type t2"><text x="240" y="190" class="tx-code" text-anchor="start">$ sftp put build.tar</text></g><g class="type t3"><text x="240" y="212" class="tx-sig" text-anchor="start">[██████████░░] 84%</text></g><g class="type t4"><text x="240" y="234" class="tx-code" text-anchor="start">$ tunnel 5432 → db:5432</text></g><g class="type t5"><text x="240" y="256" class="tx-sig" text-anchor="start">Tunnel open ✓</text></g>
+    <rect x="240" y="272" width="8" height="13" rx="1" class="fsig blink"/>
+  </g>
+  <g class="fl2"><rect x="548" y="120" width="78" height="36" rx="8" class="bg ln2"/><text x="587" y="142" class="tx" text-anchor="middle">WINDOWS</text><rect x="548" y="172" width="78" height="36" rx="8" class="bg ln2"/><text x="587" y="194" class="tx" text-anchor="middle">MACOS</text><rect x="548" y="224" width="78" height="36" rx="8" class="bg ln2"/><text x="587" y="246" class="tx" text-anchor="middle">LINUX</text></g>
+  <path d="M530 190 C 540 190, 538 138, 548 138" class="ln"/><path d="M530 190 C 540 190, 538 190, 548 190" class="ln"/><path d="M530 190 C 540 190, 538 242, 548 242" class="ln"/>
+  
+  </svg>

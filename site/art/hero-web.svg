@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420"><style>
+    .ln,.ln2,.sig{fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .ln{stroke:#9aa2ac;stroke-width:1.6} .ln2{stroke:#f5f7f9;stroke-width:2.6} .sig{stroke:#8fb0d6;stroke-width:3.2}
+    .bg{fill:#1a2028} .soft,.soft-bg{fill:#2a323c} .mute{fill:#6b7480} .ink{fill:#f5f7f9} .fsig{fill:#8fb0d6} .fsig-soft{fill:#2b4e72}
+    .grid,.dash{display:none} .anim{display:none}
+    text{font:600 11px monospace;fill:#c9ced4} .tx-big{font-size:15px;fill:#fff} .tx-sig{fill:#8fb0d6} .tx-on{fill:#17283a}</style>
+  <g class="fl3"><g><rect x="150" y="64" width="420" height="280" rx="10" class="bg ln"/><path d="M150 90L570 90" class="ln"/><circle cx="166" cy="77" r="4" class="mute"/><circle cx="180" cy="77" r="4" class="mute"/><circle cx="194" cy="77" r="4" class="mute"/></g></g>
+  <g class="fl1">
+    <g><rect x="96" y="92" width="430" height="286" rx="10" class="bg ln2"/><path d="M96 118L526 118" class="ln"/><circle cx="112" cy="105" r="4" class="mute"/><circle cx="126" cy="105" r="4" class="mute"/><circle cx="140" cy="105" r="4" class="mute"/></g>
+    <rect x="150" y="99" width="260" height="13" rx="6" class="mute"/><text x="160" y="109" class="tx" text-anchor="start">https://app.example/dashboard</text>
+    <rect x="108" y="130" width="70" height="236" rx="6" class="soft"/><rect x="120" y="146" width="40" height="5" rx="2.5" class="mute"/><rect x="120" y="168" width="46" height="5" rx="2.5" class="mute"/><rect x="120" y="190" width="34" height="5" rx="2.5" class="mute"/><rect x="120" y="212" width="44" height="5" rx="2.5" class="mute"/><rect x="120" y="234" width="38" height="5" rx="2.5" class="mute"/><rect x="116" y="140" width="54" height="16" rx="4" class="fsig-soft"/>
+    <rect x="192" y="130" width="104" height="50" rx="6" class="soft"/><text x="204" y="150" class="tx" text-anchor="start">REVENUE</text><text x="204" y="170" class="tx-big" text-anchor="start">+18.4%</text>
+    <rect x="306" y="130" width="104" height="50" rx="6" class="soft"/><text x="318" y="150" class="tx" text-anchor="start">ACTIVE</text><text x="318" y="170" class="tx-big" text-anchor="start">12,480</text>
+    <rect x="420" y="130" width="94" height="50" rx="6" class="soft"/><text x="432" y="150" class="tx" text-anchor="start">P95</text><text x="432" y="170" class="tx-big" text-anchor="start">84 ms</text>
+    <rect x="192" y="192" width="322" height="120" rx="6" class="soft"/>
+    <path d="M204 214L502 214" class="ln grid"/><path d="M204 240L502 240" class="ln grid"/><path d="M204 266L502 266" class="ln grid"/><path d="M204 292L502 292" class="ln grid"/>
+    <path d="M214 300 C 250 288, 262 252, 300 258 S 352 214, 388 222 S 440 176, 478 168 L478 304 L214 304Z" class="fsig-soft"/>
+    <path d="M214 300 C 250 288, 262 252, 300 258 S 352 214, 388 222 S 440 176, 478 168" class="sig draw" pathLength="1"/>
+    <circle cx="478" cy="168" r="4.5" class="fsig pulse"/>
+    <rect x="204" y="338" width="22" height="18" rx="2" class="fsig-soft grow g0"/><rect x="243" y="330" width="22" height="26" rx="2" class="fsig-soft grow g1"/><rect x="282" y="342" width="22" height="14" rx="2" class="fsig-soft grow g2"/><rect x="321" y="322" width="22" height="34" rx="2" class="fsig-soft grow g3"/><rect x="360" y="334" width="22" height="22" rx="2" class="fsig-soft grow g0"/><rect x="399" y="326" width="22" height="30" rx="2" class="fsig-soft grow g1"/><rect x="438" y="316" width="22" height="40" rx="2" class="fsig-soft grow g2"/><rect x="477" y="328" width="22" height="28" rx="2" class="fsig-soft grow g3"/>
+    <path d="M192 357L514 357" class="ln"/>
+  </g>
+  <g class="anim"><path d="M0 0 L0 17 L5 12 L9 20 L12 19 L8 11 L15 11Z" class="ink cursor"></path></g>
+  </svg>
