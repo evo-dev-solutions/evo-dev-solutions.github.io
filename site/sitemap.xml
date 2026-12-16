@@ -361,6 +361,21 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://evo-dev-solutions.github.io/zh/services/design/"/>
   </url>
   <url>
+    <loc>https://evo-dev-solutions.github.io/services/games/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evo-dev-solutions.github.io/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://evo-dev-solutions.github.io/fr/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://evo-dev-solutions.github.io/it/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://evo-dev-solutions.github.io/pt/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://evo-dev-solutions.github.io/es/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="es-419" href="https://evo-dev-solutions.github.io/es-419/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://evo-dev-solutions.github.io/ar/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://evo-dev-solutions.github.io/de/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://evo-dev-solutions.github.io/sv/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://evo-dev-solutions.github.io/no/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://evo-dev-solutions.github.io/ja/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://evo-dev-solutions.github.io/zh/services/games/"/>
+  </url>
+  <url>
     <loc>https://evo-dev-solutions.github.io/fr/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://evo-dev-solutions.github.io/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://evo-dev-solutions.github.io/fr/"/>
@@ -719,6 +734,21 @@
     <xhtml:link rel="alternate" hreflang="nb" href="https://evo-dev-solutions.github.io/no/services/design/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://evo-dev-solutions.github.io/ja/services/design/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://evo-dev-solutions.github.io/zh/services/design/"/>
+  </url>
+  <url>
+    <loc>https://evo-dev-solutions.github.io/fr/services/games/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evo-dev-solutions.github.io/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://evo-dev-solutions.github.io/fr/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://evo-dev-solutions.github.io/it/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://evo-dev-solutions.github.io/pt/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://evo-dev-solutions.github.io/es/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="es-419" href="https://evo-dev-solutions.github.io/es-419/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://evo-dev-solutions.github.io/ar/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://evo-dev-solutions.github.io/de/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://evo-dev-solutions.github.io/sv/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://evo-dev-solutions.github.io/no/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://evo-dev-solutions.github.io/ja/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://evo-dev-solutions.github.io/zh/services/games/"/>
   </url>
   <url>
     <loc>https://evo-dev-solutions.github.io/it/</loc>
@@ -1081,6 +1111,21 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://evo-dev-solutions.github.io/zh/services/design/"/>
   </url>
   <url>
+    <loc>https://evo-dev-solutions.github.io/it/services/games/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evo-dev-solutions.github.io/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://evo-dev-solutions.github.io/fr/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://evo-dev-solutions.github.io/it/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://evo-dev-solutions.github.io/pt/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://evo-dev-solutions.github.io/es/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="es-419" href="https://evo-dev-solutions.github.io/es-419/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://evo-dev-solutions.github.io/ar/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://evo-dev-solutions.github.io/de/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://evo-dev-solutions.github.io/sv/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://evo-dev-solutions.github.io/no/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://evo-dev-solutions.github.io/ja/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://evo-dev-solutions.github.io/zh/services/games/"/>
+  </url>
+  <url>
     <loc>https://evo-dev-solutions.github.io/pt/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://evo-dev-solutions.github.io/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://evo-dev-solutions.github.io/fr/"/>
@@ -1439,6 +1484,21 @@
     <xhtml:link rel="alternate" hreflang="nb" href="https://evo-dev-solutions.github.io/no/services/design/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://evo-dev-solutions.github.io/ja/services/design/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://evo-dev-solutions.github.io/zh/services/design/"/>
+  </url>
+  <url>
+    <loc>https://evo-dev-solutions.github.io/pt/services/games/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evo-dev-solutions.github.io/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://evo-dev-solutions.github.io/fr/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://evo-dev-solutions.github.io/it/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://evo-dev-solutions.github.io/pt/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://evo-dev-solutions.github.io/es/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="es-419" href="https://evo-dev-solutions.github.io/es-419/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://evo-dev-solutions.github.io/ar/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://evo-dev-solutions.github.io/de/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://evo-dev-solutions.github.io/sv/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://evo-dev-solutions.github.io/no/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://evo-dev-solutions.github.io/ja/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://evo-dev-solutions.github.io/zh/services/games/"/>
   </url>
   <url>
     <loc>https://evo-dev-solutions.github.io/es/</loc>
@@ -1801,6 +1861,21 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://evo-dev-solutions.github.io/zh/services/design/"/>
   </url>
   <url>
+    <loc>https://evo-dev-solutions.github.io/es/services/games/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evo-dev-solutions.github.io/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://evo-dev-solutions.github.io/fr/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://evo-dev-solutions.github.io/it/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://evo-dev-solutions.github.io/pt/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://evo-dev-solutions.github.io/es/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="es-419" href="https://evo-dev-solutions.github.io/es-419/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://evo-dev-solutions.github.io/ar/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://evo-dev-solutions.github.io/de/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://evo-dev-solutions.github.io/sv/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://evo-dev-solutions.github.io/no/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://evo-dev-solutions.github.io/ja/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://evo-dev-solutions.github.io/zh/services/games/"/>
+  </url>
+  <url>
     <loc>https://evo-dev-solutions.github.io/es-419/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://evo-dev-solutions.github.io/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://evo-dev-solutions.github.io/fr/"/>
@@ -2159,6 +2234,21 @@
     <xhtml:link rel="alternate" hreflang="nb" href="https://evo-dev-solutions.github.io/no/services/design/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://evo-dev-solutions.github.io/ja/services/design/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://evo-dev-solutions.github.io/zh/services/design/"/>
+  </url>
+  <url>
+    <loc>https://evo-dev-solutions.github.io/es-419/services/games/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evo-dev-solutions.github.io/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://evo-dev-solutions.github.io/fr/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://evo-dev-solutions.github.io/it/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://evo-dev-solutions.github.io/pt/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://evo-dev-solutions.github.io/es/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="es-419" href="https://evo-dev-solutions.github.io/es-419/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://evo-dev-solutions.github.io/ar/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://evo-dev-solutions.github.io/de/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://evo-dev-solutions.github.io/sv/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://evo-dev-solutions.github.io/no/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://evo-dev-solutions.github.io/ja/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://evo-dev-solutions.github.io/zh/services/games/"/>
   </url>
   <url>
     <loc>https://evo-dev-solutions.github.io/ar/</loc>
@@ -2521,6 +2611,21 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://evo-dev-solutions.github.io/zh/services/design/"/>
   </url>
   <url>
+    <loc>https://evo-dev-solutions.github.io/ar/services/games/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evo-dev-solutions.github.io/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://evo-dev-solutions.github.io/fr/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://evo-dev-solutions.github.io/it/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://evo-dev-solutions.github.io/pt/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://evo-dev-solutions.github.io/es/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="es-419" href="https://evo-dev-solutions.github.io/es-419/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://evo-dev-solutions.github.io/ar/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://evo-dev-solutions.github.io/de/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://evo-dev-solutions.github.io/sv/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://evo-dev-solutions.github.io/no/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://evo-dev-solutions.github.io/ja/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://evo-dev-solutions.github.io/zh/services/games/"/>
+  </url>
+  <url>
     <loc>https://evo-dev-solutions.github.io/de/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://evo-dev-solutions.github.io/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://evo-dev-solutions.github.io/fr/"/>
@@ -2879,6 +2984,21 @@
     <xhtml:link rel="alternate" hreflang="nb" href="https://evo-dev-solutions.github.io/no/services/design/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://evo-dev-solutions.github.io/ja/services/design/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://evo-dev-solutions.github.io/zh/services/design/"/>
+  </url>
+  <url>
+    <loc>https://evo-dev-solutions.github.io/de/services/games/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evo-dev-solutions.github.io/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://evo-dev-solutions.github.io/fr/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://evo-dev-solutions.github.io/it/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://evo-dev-solutions.github.io/pt/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://evo-dev-solutions.github.io/es/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="es-419" href="https://evo-dev-solutions.github.io/es-419/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://evo-dev-solutions.github.io/ar/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://evo-dev-solutions.github.io/de/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://evo-dev-solutions.github.io/sv/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://evo-dev-solutions.github.io/no/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://evo-dev-solutions.github.io/ja/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://evo-dev-solutions.github.io/zh/services/games/"/>
   </url>
   <url>
     <loc>https://evo-dev-solutions.github.io/sv/</loc>
@@ -3241,6 +3361,21 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://evo-dev-solutions.github.io/zh/services/design/"/>
   </url>
   <url>
+    <loc>https://evo-dev-solutions.github.io/sv/services/games/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evo-dev-solutions.github.io/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://evo-dev-solutions.github.io/fr/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://evo-dev-solutions.github.io/it/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://evo-dev-solutions.github.io/pt/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://evo-dev-solutions.github.io/es/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="es-419" href="https://evo-dev-solutions.github.io/es-419/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://evo-dev-solutions.github.io/ar/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://evo-dev-solutions.github.io/de/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://evo-dev-solutions.github.io/sv/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://evo-dev-solutions.github.io/no/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://evo-dev-solutions.github.io/ja/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://evo-dev-solutions.github.io/zh/services/games/"/>
+  </url>
+  <url>
     <loc>https://evo-dev-solutions.github.io/no/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://evo-dev-solutions.github.io/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://evo-dev-solutions.github.io/fr/"/>
@@ -3599,6 +3734,21 @@
     <xhtml:link rel="alternate" hreflang="nb" href="https://evo-dev-solutions.github.io/no/services/design/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://evo-dev-solutions.github.io/ja/services/design/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://evo-dev-solutions.github.io/zh/services/design/"/>
+  </url>
+  <url>
+    <loc>https://evo-dev-solutions.github.io/no/services/games/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evo-dev-solutions.github.io/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://evo-dev-solutions.github.io/fr/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://evo-dev-solutions.github.io/it/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://evo-dev-solutions.github.io/pt/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://evo-dev-solutions.github.io/es/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="es-419" href="https://evo-dev-solutions.github.io/es-419/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://evo-dev-solutions.github.io/ar/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://evo-dev-solutions.github.io/de/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://evo-dev-solutions.github.io/sv/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://evo-dev-solutions.github.io/no/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://evo-dev-solutions.github.io/ja/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://evo-dev-solutions.github.io/zh/services/games/"/>
   </url>
   <url>
     <loc>https://evo-dev-solutions.github.io/ja/</loc>
@@ -3961,6 +4111,21 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://evo-dev-solutions.github.io/zh/services/design/"/>
   </url>
   <url>
+    <loc>https://evo-dev-solutions.github.io/ja/services/games/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evo-dev-solutions.github.io/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://evo-dev-solutions.github.io/fr/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://evo-dev-solutions.github.io/it/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://evo-dev-solutions.github.io/pt/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://evo-dev-solutions.github.io/es/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="es-419" href="https://evo-dev-solutions.github.io/es-419/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://evo-dev-solutions.github.io/ar/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://evo-dev-solutions.github.io/de/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://evo-dev-solutions.github.io/sv/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://evo-dev-solutions.github.io/no/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://evo-dev-solutions.github.io/ja/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://evo-dev-solutions.github.io/zh/services/games/"/>
+  </url>
+  <url>
     <loc>https://evo-dev-solutions.github.io/zh/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://evo-dev-solutions.github.io/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://evo-dev-solutions.github.io/fr/"/>
@@ -4319,6 +4484,21 @@
     <xhtml:link rel="alternate" hreflang="nb" href="https://evo-dev-solutions.github.io/no/services/design/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://evo-dev-solutions.github.io/ja/services/design/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://evo-dev-solutions.github.io/zh/services/design/"/>
+  </url>
+  <url>
+    <loc>https://evo-dev-solutions.github.io/zh/services/games/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://evo-dev-solutions.github.io/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://evo-dev-solutions.github.io/fr/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://evo-dev-solutions.github.io/it/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://evo-dev-solutions.github.io/pt/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://evo-dev-solutions.github.io/es/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="es-419" href="https://evo-dev-solutions.github.io/es-419/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://evo-dev-solutions.github.io/ar/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://evo-dev-solutions.github.io/de/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="sv" href="https://evo-dev-solutions.github.io/sv/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://evo-dev-solutions.github.io/no/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://evo-dev-solutions.github.io/ja/services/games/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://evo-dev-solutions.github.io/zh/services/games/"/>
   </url>
   <url>
     <loc>https://evo-dev-solutions.github.io/articles/</loc>
