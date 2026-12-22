@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 Disallow: /thanks/
-Sitemap: https://evo-dev-solutions.github.io/sitemap.xml
+Sitemap: https://evodev-solutions.com/sitemap.xml
